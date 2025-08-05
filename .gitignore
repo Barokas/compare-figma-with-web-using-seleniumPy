@@ -11,7 +11,15 @@
 .mtj.tmp/
 
 # Package Files #
-*.jar
+# Ignore everything
+*
+
+# But not these files/folders:
+!tests/
+!ApplitoolsResultsSerialzer.py
+!README*
+!requirements*
+
 *.war
 *.nar
 *.ear
@@ -31,4 +39,6 @@ reports/
 *.err
 node_modules
 *.pyc
-.mov
+*.mov
+*.venv
+*.vscode
