@@ -31,3 +31,4 @@ reports/
 *.err
 node_modules
 *.pyc
+.mov
